@@ -29,7 +29,7 @@ There is a fifth type: manual data collection, Usually in the form of batch file
 
 ### **Unstructured Data**
 
-- Includes free-form text, images, audio, and video. Examples range from product reviews to satellite imagery.
+- Includes free-form text, images, audio, or video. Examples range from product reviews to satellite imagery.
 
 ## **Machine Generated vs. Manually Generated Data**
 
